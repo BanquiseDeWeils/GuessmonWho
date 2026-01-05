@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "guesswhoaddon",
+  "version": "${version}",
+  "name": "GuessWhoAddOn",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/guesswhoaddon/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "fr.bdw.gwad.Guesswhoaddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
